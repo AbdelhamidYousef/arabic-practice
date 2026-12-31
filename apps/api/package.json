@@ -12,6 +12,7 @@
     "coverage": "vitest run --coverage",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "tsx src/db/migrate.ts",
+    "db:migrate:deploy": "node scripts/migrate-on-deploy.mjs",
     "db:seed": "tsx src/db/seed/index.ts",
     "db:reset": "tsx src/db/reset.ts",
     "build": "tsx scripts/build.ts",

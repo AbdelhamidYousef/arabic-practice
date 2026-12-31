@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "pnpm --filter @arabic/api build && pnpm build",
+  "buildCommand": "pnpm --filter @arabic/api db:migrate:deploy && pnpm --filter @arabic/api build && pnpm build",
   "regions": ["fra1"],
   "functions": {
     "api/index.js": {
